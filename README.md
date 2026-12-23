@@ -1,6 +1,6 @@
 # Predictive Maintenance of Automobile Battery and Engine with AI/ML
 
-![Machine Learning](https://img.shields.io/badge/Machine%20Learning-Gradient%20Boosting-blue) ![Arduino](https://img.shields.io/badge/Hardware-Arduino%20UNO-00979D) ![Domain](https://img.shields.io/badge/Domain-Predictive%20Maintenance-orange) ![Research](https://img.shields.io/badge/Research-IIT%20Roorkee-red)
+![Machine Learning](https://img.shields.io/badge/Machine%20Learning-Gradient%20Boosting-blue) ![Arduino](https://img.shields.io/badge/Hardware-Arduino%20UNO-00979D) ![Domain](https://img.shields.io/badge/Domain-Predictive%20Maintenance-orange) 
 
 A hardware-integrated machine learning framework for monitoring lead-acid automobile batteries, predicting State of Charge (SOC) and State of Health (SOH), and estimating Remaining Useful Life (RUL) using sensor measurements and battery degradation features.
 
