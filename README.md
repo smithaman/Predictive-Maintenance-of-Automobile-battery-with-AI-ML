@@ -142,6 +142,3 @@ The academic poster contains the hardware setup, circuit architecture, methodolo
 - D. Pavlov, *Lead-Acid Batteries: Science and Technology*, Elsevier, 2017.
 - C. Julien, A. Mauger, A. Vijh and K. Zaghib, *Lithium Batteries: Science and Technology*, Springer, 2015.
 
----
-
-Academic project | IIT Roorkee | AI/ML × Embedded Systems × Predictive Maintenance
